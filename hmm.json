@@ -58,7 +58,7 @@
 			"name": "SScript",
 			"type": "git",
 			"dir": null,
-			"ref": "main",
+			"ref": "7.7.0",
 			"url": "https://github.com"
 		},
 		{
@@ -66,7 +66,7 @@
 			"type": "git",
 			"dir": null,
 			"ref": "dev",
-			"url": "https://github.com/ShadowMario/flxanimate"
+			"url": "https://github.com"
 		},
 		{
 			"name": "linc_luajit",
@@ -80,35 +80,35 @@
 			"type": "git",
 			"dir": null,
 			"ref": "3538a1c2bb07b04208cd014220207f8173acdb21",
-			"url": "https://github.com/MAJigsaw77/hxdiscord_rpc"
+			"url": "https://github.com"
 		},
 		{
 			"name": "hxvlc",
 			"type": "git",
 			"dir": null,
 			"ref": "70e7f5f3e76d526ac6fb8f0e6665efe7dfda589d",
-			"url": "https://github.com/MAJigsaw77/hxvlc"
+			"url": "https://github.com"
 		},
 		{
 			"name": "funkin.vis",
 			"type": "git",
 			"dir": null,
 			"ref": "d5361037efa3a02c4ab20b5bd14ca11e7d00f519",
-			"url": "https://github.com/FunkinCrew/funkVis"
+			"url": "https://github.com"
 		},
 		{
 			"name": "grig.audio",
 			"type": "git",
 			"dir": null,
 			"ref": "cbf91e2180fd2e374924fe74844086aab7891666",
-			"url": "https://gitlab.com/haxe-grig/grig.audio.git"
+			"url": "https://gitlab.com"
 		},
 		{
 			"name": "extension-androidtools",
 			"type": "git",
 			"dir": null,
 			"ref": "df9dfd0cda74e5460ae3afcfff1081c50959ed4a",
-			"url": "https://github.com/MAJigsaw77/extension-androidtools"
+			"url": "https://github.com"
 		}
 	]
 }
