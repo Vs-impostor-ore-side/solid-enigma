@@ -77,13 +77,17 @@
 		},
 		{
 			"name": "funkin.vis",
-			"type": "haxelib",
-			"version": null
+			"type": "git",
+			"dir": null,
+			"ref": "d5361037efa3a02c4ab20b5bd14ca11e7d00f519",
+			"url": "https://github.com"
 		},
 		{
 			"name": "grig.audio",
-			"type": "haxelib",
-			"version": null
+			"type": "git",
+			"dir": null,
+			"ref": "cbf91e2180fd2e374924fe74844086aab7891666",
+			"url": "https://gitlab.com"
 		},
 		{
 			"name": "extension-androidtools",
